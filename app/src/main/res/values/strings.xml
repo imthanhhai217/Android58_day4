@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Android58_day4</string>
+    <string name="address"><u>Dia chi</u></string>
+    <string name="user_name">User name</string>
+    <string name="password">password</string>
+    <string name="login">Login</string>
+    <string name="remember_me"> Remember me</string>
+    <string name="male">male</string>
+    <string name="female">female</string>
+</resources>
